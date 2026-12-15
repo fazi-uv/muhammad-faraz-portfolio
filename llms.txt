@@ -1,0 +1,38 @@
+# Muhammad Faraz Hussain
+
+> Muhammad Faraz Hussain is a React & Node.js full-stack developer with a cyber security background, based in Burewala, Punjab, Pakistan. Available for freelance and remote work for local businesses and remote clients worldwide.
+
+Website: https://muhammadfarazhussain.me/
+Email: Rajputfaraz086@gmail.com
+GitHub: https://github.com/fazi-uv
+LinkedIn: https://www.linkedin.com/in/muhammadfarazhussain
+
+## Services and skills
+
+- React & Node.js full-stack web development
+- Cyber Security & VAPT (network security, AWS & Azure, incident response)
+- Shopify & eBay store management
+- Meta Ads & marketing, TikTok Ads
+- SEO content & design, product listing SEO
+- Design & content: logo design, social media posts, thumbnail design, photo editing, WordPress theme customisation, prompt engineering
+- Website testing & QA audits
+
+## Projects
+
+- Cottage Randwick (https://cottagerandwick.com.au/): A complete Next.js restaurant system for Cottage Randwick in Sydney — online ordering for pickup and dine-in, Square card payments with POS receipt printing, live admin panel, customer chat, table reservations and order confirmation emails, on Cloudflare Pages, Workers and D1.
+- TeachPrepAI (https://teachprepai.site): An independent review and guide site covering AI tools for teachers — honest comparisons, free picks, lesson-planning resources and a free Teacher AI tool for creating classroom materials.
+- American Mega Mart: A USA general store built with Next.js, TypeScript, Tailwind CSS and Supabase.
+- Fragrances In (https://fragrancesin.vercel.app/): A fragrance web store designed and built with React and Node.js — product catalogue, shopping experience and store management.
+- The Brain Games: A free browser-games website.
+- Website Testing & QA Audit: A complete 363-check website testing and QA audit of TeachPrepAI covering functional, UI/UX, responsive, performance and security testing.
+
+## Education
+
+- BS Computer Science, The University of Lahore
+- Intermediate in Computer Science (ICS), Aspire College
+- Matriculation, BTM School, Burewala, Punjab
+
+## Contact
+
+- Email: Rajputfaraz086@gmail.com
+- Portfolio: https://muhammadfarazhussain.me/
