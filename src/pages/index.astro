@@ -56,21 +56,23 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   .topbar .avatar{flex:none;width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(60,78,105,.22)}
 
   /* hero slider — like the reference, but decent */
-  .hero{position:relative;margin-top:16px;border-radius:34px;padding:34px 0 26px;overflow:hidden}
+  .hero{position:relative;margin-top:16px;border-radius:34px;padding:34px 0 30px;overflow:hidden}
   .hero h1{margin:0;text-align:center;font-size:clamp(24px,4.4vw,38px);font-weight:700;letter-spacing:-.015em;padding:0 20px}
   .hero h1 span{font-weight:500;color:#5a6373}
-  .stage{position:relative;height:min(600px,calc(100dvh - 250px));min-height:470px;margin-top:10px;
+  /* taller stage + card kept fully inside it, so every slide is complete */
+  .stage{position:relative;height:672px;margin-top:18px;
     perspective:1600px;perspective-origin:50% 46%;touch-action:pan-y;cursor:grab;overflow:hidden}
   .stage:active{cursor:grabbing}
   .track{position:absolute;inset:0;transform-style:preserve-3d}
-  .card{position:absolute;left:50%;top:50%;width:min(430px,80vw);height:min(560px,100%);
-    margin-left:calc(min(430px,80vw)/-2);margin-top:calc(min(560px,calc(100dvh - 260px))/-2);
+  .card{position:absolute;left:50%;top:16px;width:min(430px,80vw);height:calc(100% - 32px);
+    margin-left:calc(min(430px,80vw)/-2);
     border-radius:30px;overflow:hidden;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);
     box-shadow:0 28px 60px rgba(60,78,105,.20),0 6px 18px rgba(60,78,105,.10);
     transition:transform .75s cubic-bezier(.22,1,.32,1),opacity .75s ease,filter .75s ease;
     will-change:transform;user-select:none;-webkit-user-select:none;display:flex;flex-direction:column}
-  .card .photo{width:100%;height:52%;object-fit:cover;object-position:center top;pointer-events:none;flex:none}
-  .card .panel{flex:1;padding:20px 26px 24px;display:flex;flex-direction:column;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
+  /* photo a touch taller + more panel top space = slide titles sit lower, fully visible */
+  .card .photo{width:100%;height:48%;object-fit:cover;object-position:center top;pointer-events:none;flex:none}
+  .card .panel{flex:1;min-height:0;padding:24px 26px 24px;display:flex;flex-direction:column;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
   .card h2{margin:0;font-size:27px;line-height:1.14;font-weight:700;letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
   .card h2 .count{font-size:13px;font-weight:600;color:#9aa3b2;flex:none;letter-spacing:.06em}
   .card .cat{margin:4px 0 0;font-size:14.5px;font-weight:600;color:#6b7486}
@@ -88,7 +90,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   .card:not(.is-center) h2 .count{display:none}
 
   /* bottom pill — circular picture, name, prev / next */
-  .dock{width:min(520px,calc(100% - 36px));margin:6px auto 0;border-radius:999px;display:flex;align-items:center;gap:10px;padding:10px 12px;position:relative;z-index:5}
+  .dock{width:min(520px,calc(100% - 36px));margin:16px auto 0;border-radius:999px;display:flex;align-items:center;gap:10px;padding:10px 12px;position:relative;z-index:5}
   .dock .nav{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.8);border:1px solid #e4e9f1;transition:background .25s,transform .25s}
   .dock .nav:hover{background:#fff}
   .dock .nav:active{transform:scale(.93)}
@@ -157,14 +159,14 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     .topbar nav a{padding:9px 11px;font-size:13.5px}
     .topbar nav a{padding:8px 8px;font-size:12.5px}
     .hero{padding-top:24px;border-radius:28px}
-    .stage{height:min(560px,calc(100dvh - 230px));min-height:440px}
-    .card{width:min(430px,82vw);margin-left:calc(min(430px,82vw)/-2);border-radius:26px}
-    .card .photo{height:43%}
-    .card .panel{padding:14px 20px 16px}
+    .stage{height:648px;margin-top:14px}
+    .card{top:12px;height:calc(100% - 24px);width:min(430px,82vw);margin-left:calc(min(430px,82vw)/-2);border-radius:26px}
+    .card .photo{height:42%}
+    .card .panel{padding:20px 20px 18px}
     .card .built{margin-top:10px;font-size:12.5px}
     .card .visit{padding-top:12px}
     .card h2{font-size:23px}
-    .card .desc{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .card .desc{font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
     .card .tags span:nth-child(4){display:none}
     .dock .thumb{width:48px;height:48px}
     .dock .who b{font-size:14.5px}
