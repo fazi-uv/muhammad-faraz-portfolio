@@ -6,7 +6,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>Muhammad Faraz Hussain — Astro Developer and React Node.js</title>
 <meta name="description" content="Muhammad Faraz Hussain — Astro Developer (major focus) and E-commerce Specialist. Fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
@@ -25,7 +25,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 <style is:global>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;touch-action:pan-x pan-y}
   body{
     margin:0;min-height:100dvh;overflow-x:hidden;
     font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -53,6 +53,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   .topbar nav{flex:none;margin-left:auto;display:flex;align-items:center;gap:4px}
   .topbar nav a{text-decoration:none;font-size:14.5px;font-weight:550;color:#3d4452;padding:10px 16px;border-radius:999px;transition:background .25s}
   .topbar nav a:hover{background:rgba(255,255,255,.75)}
+  .topbar nav .sep{display:none}
   .topbar .avatar{flex:none;width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(60,78,105,.22)}
 
   /* hero slider — like the reference, but decent */
@@ -153,15 +154,16 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   @media (max-width:720px){
     .wrap{padding:12px 12px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
     .topbar{height:auto;flex-wrap:wrap;border-radius:28px;padding:12px 14px 8px 18px;row-gap:4px}
-    .topbar nav{order:3;flex-basis:100%;width:100%;display:grid;grid-template-columns:1fr 1fr 1fr;justify-content:center;margin:0}
-    .topbar nav a{text-align:center}
+    .topbar nav{order:3;flex-basis:100%;width:100%;display:flex;align-items:center;justify-content:space-between;margin:0;padding:0 8px}
+    .topbar nav a{text-align:center;padding:8px 6px;font-size:13px}
+    .topbar nav a:first-child{text-align:left;padding-left:2px}
+    .topbar nav a:last-child{text-align:right;padding-right:2px}
+    .topbar nav .sep{display:block;width:1px;height:16px;flex:none;border-radius:1px;background:linear-gradient(transparent,rgba(90,105,135,.5),transparent)}
     .topbar .avatar{order:2;width:38px;height:38px}
     .topbar .name{font-size:11.5px;letter-spacing:.06em;text-align:center;padding-left:38px}
     .hero h1{text-align:center}
     .hero h1 span{display:block;margin-top:6px;text-align:center}
     .dock .who{text-align:center}
-    .topbar nav a{padding:9px 11px;font-size:13.5px}
-    .topbar nav a{padding:8px 8px;font-size:12.5px}
     .hero{padding-top:24px;border-radius:28px}
     .stage{height:648px;margin-top:14px}
     .card{top:12px;height:calc(100% - 24px);width:min(430px,82vw);margin-left:calc(min(430px,82vw)/-2);border-radius:26px}
@@ -195,12 +197,14 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   font-size:14.5px;font-weight:650;box-shadow:0 16px 36px rgba(30,40,60,.30);transition:transform .25s,background .25s}
 .chat-fab:hover{background:#2a2e38;transform:translateY(-2px)}
 .chat-fab svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.chat-panel{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:61;
-  width:min(380px,calc(100vw - 24px));height:min(580px,calc(100dvh - 36px));border-radius:28px;display:flex;flex-direction:column;overflow:hidden;
-  background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.92);
+.chat-panel{position:fixed;inset:0;z-index:61;
+  width:100%;height:100dvh;border-radius:0;display:flex;flex-direction:column;overflow:hidden;
+  background:linear-gradient(160deg,rgba(248,250,253,.97),rgba(231,239,248,.95));
   -webkit-backdrop-filter:blur(26px) saturate(1.45);backdrop-filter:blur(26px) saturate(1.45);
-  box-shadow:0 30px 70px rgba(50,68,95,.28),inset 0 1px 0 rgba(255,255,255,.95);
-  opacity:0;transform:translateY(16px) scale(.98);pointer-events:none;transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.32,1)}
+  opacity:0;transform:translateY(24px);pointer-events:none;transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.32,1)}
+.chat-head{padding-top:calc(15px + env(safe-area-inset-top,0px))!important}
+.chat-head,.chat-msgs,.chat-chips,.chat-form{padding-left:max(16px,calc((100vw - 760px)/2));padding-right:max(16px,calc((100vw - 760px)/2))}
+.chat-form{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
 .chat-panel.open{opacity:1;transform:none;pointer-events:auto}
 .chat-head{display:flex;align-items:center;gap:11px;padding:15px 16px;border-bottom:1px solid rgba(210,219,232,.65);background:rgba(255,255,255,.45)}
 .chat-head img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(60,78,105,.22)}
@@ -223,14 +227,14 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 .chat-chips button{font-size:12.5px;font-weight:650;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid #e2e7ef;color:#333a48;transition:background .2s}
 .chat-chips button:hover{background:#fff}
 .chat-form{display:flex;gap:9px;padding:12px;border-top:1px solid rgba(210,219,232,.65);background:rgba(255,255,255,.45)}
-.chat-form input{flex:1;min-width:0;font:inherit;font-size:14.5px;padding:12px 16px;border-radius:999px;border:1px solid #e0e6ef;background:rgba(255,255,255,.92);color:#1c1e24;outline:none}
+.chat-form input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 16px;border-radius:999px;border:1px solid #e0e6ef;background:rgba(255,255,255,.92);color:#1c1e24;outline:none}
 .chat-form input:focus{border-color:#b9c2d0}
 .chat-send{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:#16181d;color:#fff;transition:background .2s,transform .2s}
 .chat-send:hover{background:#2a2e38}.chat-send:active{transform:scale(.93)}
 .chat-send svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:720px){
   .chat-fab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));padding:12px 17px}
-  .chat-panel{right:12px;left:12px;width:auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));height:min(580px,calc(100dvh - 24px));border-radius:24px}
+  .chat-panel{inset:0;width:100%;height:100dvh;border-radius:0}
 }
 @media (prefers-reduced-motion:reduce){.chat-panel,.chat-fab{transition-duration:.01ms}.msg.typing i{animation:none}.chat-msgs{scroll-behavior:auto}}
 </style>
@@ -241,8 +245,8 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   <header class="topbar glass">
     <div class="name">Muhammad Faraz Hussain</div>
     <nav aria-label="Portfolio">
-      <a href="#work">Projects</a>
-      <a href="#education">Education</a>
+      <a href="#work">Projects</a><i class="sep" aria-hidden="true"></i>
+      <a href="#education">Education</a><i class="sep" aria-hidden="true"></i>
       <a href="#contact">Contact</a>
     </nav>
     <img class="avatar" src={images.faraz} alt="Muhammad Faraz Hussain">
@@ -329,9 +333,9 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <!-- AI chatbot -->
 <button class="chat-fab" id="chatFab" aria-haspopup="dialog" aria-expanded="false" aria-controls="chatPanel">
   <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/></svg>
-  Ask Faraz AI
+  Ask
 </button>
-<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Chat with Faraz AI assistant" aria-hidden="true">
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="true" aria-label="Chat with Faraz AI assistant" aria-hidden="true">
   <div class="chat-head">
     <img src={images.faraz} alt="Muhammad Faraz Hussain">
     <div class="who"><b>Faraz AI Assistant</b><span><i></i>Ask about skills &amp; projects</span></div>
@@ -494,7 +498,9 @@ function addMsg(text,who){
   if(who==='bot'){d.innerHTML=text;}else{d.textContent=text;}
   msgs.appendChild(d); scrollDown(); return d;
 }
+document.addEventListener('gesturestart',function(e){e.preventDefault();});
 function openChat(){
+  document.body.style.overflow='hidden';
   panel.classList.add('open'); panel.setAttribute('aria-hidden','false');
   fab.setAttribute('aria-expanded','true'); fab.style.display='none';
   if(!greeted){greeted=true;
@@ -502,6 +508,7 @@ function openChat(){
   setTimeout(function(){input.focus();},80);
 }
 function closeChat(){
+  document.body.style.overflow='';
   panel.classList.remove('open'); panel.setAttribute('aria-hidden','true');
   fab.setAttribute('aria-expanded','false'); fab.style.display='';
   fab.focus();
