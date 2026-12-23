@@ -1,0 +1,407 @@
+---
+import { images } from "../data/images";
+const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://muhammadfarazhussain.me/#person", "name": "Muhammad Faraz Hussain", "url": "https://muhammadfarazhussain.me/", "jobTitle": "Astro Developer & E-commerce Specialist", "description": "Muhammad Faraz Hussain is an Astro Developer (major focus) and E-commerce Specialist building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.", "email": "mailto:Rajputfaraz086@gmail.com", "knowsAbout": ["Astro", "E-commerce", "SEO", "React", "Node.js", "JavaScript", "HTML", "CSS", "Flutter", "Web Development", "Online Stores"], "sameAs": ["https://github.com/fazi-uv", "https://www.linkedin.com/in/muhammadfarazhussain", "https://linktr.ee/Muhammadfarazhussain"]}, {"@type": "WebSite", "name": "Muhammad Faraz Hussain \u2014 Astro Developer", "url": "https://muhammadfarazhussain.me/"}, {"@type": "ProfilePage", "url": "https://muhammadfarazhussain.me/", "mainEntity": {"@id": "https://muhammadfarazhussain.me/#person"}}]};
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist</title>
+<meta name="description" content="Muhammad Faraz Hussain — Astro Developer (major focus) and E-commerce Specialist. Fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<meta name="keywords" content="Muhammad Faraz Hussain, Astro Developer, E-commerce Specialist, SEO, React Developer, Node.js Developer, JavaScript Developer, HTML, CSS, Flutter Developer, Web Developer Pakistan">
+<meta name="author" content="Muhammad Faraz Hussain">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://muhammadfarazhussain.me/">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist">
+<meta property="og:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<meta property="og:url" content="https://muhammadfarazhussain.me/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist">
+<meta name="twitter:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+<style is:global>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;min-height:100dvh;overflow-x:hidden;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:#1c1e24;
+    /* intihai decent background — soft, light, quiet */
+    background:
+      radial-gradient(720px 520px at 12% -6%, rgba(196,214,235,.55), transparent 65%),
+      radial-gradient(760px 560px at 92% 4%, rgba(232,214,228,.45), transparent 65%),
+      radial-gradient(900px 700px at 50% 115%, rgba(205,226,218,.40), transparent 65%),
+      linear-gradient(180deg,#eef2f6 0%,#e7edf3 48%,#eef1f4 100%);
+    background-attachment:fixed;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  a{color:inherit}
+  :focus-visible{outline:2px solid #1c1e24;outline-offset:2px;border-radius:10px}
+  .glass{background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.85);
+    -webkit-backdrop-filter:blur(22px) saturate(1.35);backdrop-filter:blur(22px) saturate(1.35);
+    box-shadow:0 18px 44px rgba(60,78,105,.14),inset 0 1px 0 rgba(255,255,255,.9)}
+
+  .wrap{width:min(1120px,100%);margin:0 auto;padding:18px 18px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+
+  /* simple decent top bar */
+  .topbar{height:60px;border-radius:999px;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 22px}
+  .topbar .name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+  .topbar nav{flex:none;margin-left:auto;display:flex;align-items:center;gap:4px}
+  .topbar nav a{text-decoration:none;font-size:14.5px;font-weight:550;color:#3d4452;padding:10px 16px;border-radius:999px;transition:background .25s}
+  .topbar nav a:hover{background:rgba(255,255,255,.75)}
+  .topbar .avatar{flex:none;width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(60,78,105,.22)}
+
+  /* hero slider — like the reference, but decent */
+  .hero{position:relative;margin-top:16px;border-radius:34px;padding:34px 0 26px;overflow:hidden}
+  .hero h1{margin:0;text-align:center;font-size:clamp(24px,4.4vw,38px);font-weight:700;letter-spacing:-.015em;padding:0 20px}
+  .hero h1 span{font-weight:500;color:#5a6373}
+  .stage{position:relative;height:min(600px,calc(100dvh - 250px));min-height:470px;margin-top:10px;
+    perspective:1600px;perspective-origin:50% 46%;touch-action:pan-y;cursor:grab;overflow:hidden}
+  .stage:active{cursor:grabbing}
+  .track{position:absolute;inset:0;transform-style:preserve-3d}
+  .card{position:absolute;left:50%;top:50%;width:min(430px,80vw);height:min(560px,100%);
+    margin-left:calc(min(430px,80vw)/-2);margin-top:calc(min(560px,calc(100dvh - 260px))/-2);
+    border-radius:30px;overflow:hidden;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);
+    box-shadow:0 28px 60px rgba(60,78,105,.20),0 6px 18px rgba(60,78,105,.10);
+    transition:transform .75s cubic-bezier(.22,1,.32,1),opacity .75s ease,filter .75s ease;
+    will-change:transform;user-select:none;-webkit-user-select:none;display:flex;flex-direction:column}
+  .card .photo{width:100%;height:52%;object-fit:cover;object-position:center top;pointer-events:none;flex:none}
+  .card .panel{flex:1;padding:20px 26px 24px;display:flex;flex-direction:column;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
+  .card h2{margin:0;font-size:27px;line-height:1.14;font-weight:700;letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .card h2 .count{font-size:13px;font-weight:600;color:#9aa3b2;flex:none;letter-spacing:.06em}
+  .card .cat{margin:4px 0 0;font-size:14.5px;font-weight:600;color:#6b7486}
+  .card .desc{margin:11px 0 0;font-size:15px;line-height:1.55;color:#454d5e}
+  .card .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+  .card .tags span{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:#eef1f6;border:1px solid #e2e7ef;color:#4a5264}
+  .card .visit{margin-top:auto;padding-top:16px}
+  .card .visit a{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;background:#16181d;color:#fff;
+    font-size:14.5px;font-weight:650;text-decoration:none;transition:transform .25s,background .25s}
+  .card .visit a:hover{background:#2a2e38;transform:translateY(-1px)}
+  .card .visit svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .card:not(.is-center){cursor:pointer}
+  .card:not(.is-center) .desc,.card:not(.is-center) .tags,.card:not(.is-center) .visit,.card:not(.is-center) .built{visibility:hidden}
+  .card:not(.is-center) h2{font-size:20px}
+  .card:not(.is-center) h2 .count{display:none}
+
+  /* bottom pill — circular picture, name, prev / next */
+  .dock{width:min(520px,calc(100% - 36px));margin:6px auto 0;border-radius:999px;display:flex;align-items:center;gap:10px;padding:10px 12px;position:relative;z-index:5}
+  .dock .nav{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.8);border:1px solid #e4e9f1;transition:background .25s,transform .25s}
+  .dock .nav:hover{background:#fff}
+  .dock .nav:active{transform:scale(.93)}
+  .dock .nav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .dock .thumb{width:58px;height:58px;flex:none;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 6px 16px rgba(60,78,105,.22)}
+  .dock .who{flex:1;min-width:0}
+  .dock .who b{display:block;font-size:16.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dock .who span{display:block;font-size:13.5px;color:#5a6373;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dots{display:flex;gap:6px;justify-content:center;align-items:center;padding:14px 0 2px}
+  .dots button{width:26px;height:26px;display:grid;place-items:center;padding:0}
+  .dots i{display:block;width:7px;height:7px;border-radius:99px;background:#b9c2d0;transition:all .45s cubic-bezier(.22,1,.32,1)}
+  .dots button.on i{width:26px;background:#1c1e24}
+
+  /* scroll: project gallery */
+  .section{margin-top:22px;border-radius:34px;padding:34px clamp(20px,4vw,44px) 40px}
+  .section .kicker{font-size:13px;font-weight:650;letter-spacing:.16em;text-transform:uppercase;color:#8a93a5;margin:0}
+  .section h2{margin:8px 0 0;font-size:clamp(26px,4vw,36px);font-weight:700;letter-spacing:-.015em}
+  .section .lead{margin:10px 0 0;font-size:15.5px;line-height:1.6;color:#4a5264;max-width:640px}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+  .proj{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(255,255,255,.9);border-radius:24px;overflow:hidden;
+    box-shadow:0 12px 30px rgba(60,78,105,.10);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+  .proj:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(60,78,105,.16)}
+  .proj img{width:100%;height:190px;object-fit:cover;display:block}
+  .proj .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .proj h3{margin:0;font-size:18.5px;font-weight:700}
+  .proj .cat{margin:3px 0 0;font-size:13px;font-weight:600;color:#7c8598}
+  .proj p{margin:10px 0 0;font-size:14px;line-height:1.55;color:#4a5264;flex:1}
+  .proj .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+  .proj .tags span{font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:#eef1f6;border:1px solid #e2e7ef;color:#4a5264}
+  .proj a.go{margin-top:16px;display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;text-decoration:none}
+  .proj a.go svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+  .proj a.go:hover svg{transform:translateX(3px)}
+
+  .about-grid{display:grid;grid-template-columns:280px 1fr;gap:34px;margin-top:28px;align-items:start}
+  .about-grid .portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:26px;border:1px solid #fff;box-shadow:0 18px 40px rgba(60,78,105,.18)}
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+  .skills div{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:16px 18px}
+  .skills b{display:block;font-size:15px}
+  .skills span{display:block;margin-top:3px;font-size:13px;line-height:1.5;color:#5a6373}
+  .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;background:#16181d;color:#fff;font-size:14.5px;font-weight:650;text-decoration:none;transition:background .25s,transform .25s}
+  .btn:hover{background:#2a2e38;transform:translateY(-1px)}
+  .btn.ghost{background:rgba(255,255,255,.8);color:#1c1e24;border:1px solid #e0e6ef}
+  .built{margin:13px 0 0;font-size:13.5px;line-height:1.5;color:#454d5e}
+  .built span{font-weight:700;color:#1c1e24}
+  .card .visit{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .domain{font-size:13.5px;font-weight:600;color:#5a6373;text-decoration:underline;text-underline-offset:3px}
+  .domain:hover{color:#1c1e24}
+  .proj .domain{margin-top:8px}
+  .timeline{margin-top:26px;display:grid;gap:12px}
+  .timeline div{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:20px 22px;display:grid;grid-template-columns:150px 1fr;gap:18px}
+  .timeline .years{font-size:13.5px;font-weight:700;color:#7c8598;padding-top:3px}
+  .timeline h3{margin:0;font-size:18px;font-weight:700}
+  .timeline p{margin:5px 0 0;font-size:14.5px;line-height:1.6;color:#4a5264}
+  @media (max-width:720px){.timeline div{grid-template-columns:1fr;gap:6px}}
+  footer{margin-top:22px;text-align:center;font-size:13.5px;color:#7c8598;padding:6px 0 2px}
+  footer b{color:#3d4452}
+
+  @media (max-width:860px){.gallery{grid-template-columns:1fr 1fr}}
+  @media (max-width:720px){
+    .wrap{padding:12px 12px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .topbar{height:auto;flex-wrap:wrap;border-radius:28px;padding:12px 14px 8px 18px;row-gap:4px}
+    .topbar nav{order:3;flex-basis:100%;justify-content:center;margin:0}
+    .topbar .avatar{order:2;width:38px;height:38px}
+    .topbar .name{font-size:11.5px;letter-spacing:.06em}
+    .topbar nav a{padding:9px 11px;font-size:13.5px}
+    .topbar nav a{padding:8px 8px;font-size:12.5px}
+    .hero{padding-top:24px;border-radius:28px}
+    .stage{height:min(560px,calc(100dvh - 230px));min-height:440px}
+    .card{width:min(430px,82vw);margin-left:calc(min(430px,82vw)/-2);border-radius:26px}
+    .card .photo{height:43%}
+    .card .panel{padding:14px 20px 16px}
+    .card .built{margin-top:10px;font-size:12.5px}
+    .card .visit{padding-top:12px}
+    .card h2{font-size:23px}
+    .card .desc{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .card .tags span:nth-child(4){display:none}
+    .dock .thumb{width:48px;height:48px}
+    .dock .who b{font-size:14.5px}
+    .dock .who span{font-size:12.5px}
+    .dock .nav{width:42px;height:42px}
+    .gallery{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr;gap:22px}
+    .about-grid .portrait{aspect-ratio:1/1;max-height:380px}
+    .skills{grid-template-columns:1fr}
+    .section{border-radius:28px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .card,.dots i,.proj{transition-duration:.01ms}
+  }
+
+.skill-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.skill-chips span{font-size:13px;font-weight:650;padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#333a48}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar glass">
+    <div class="name">Muhammad Faraz Hussain</div>
+    <nav aria-label="Portfolio">
+      <a href="#work">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <img class="avatar" src={images.faraz} alt="Muhammad Faraz Hussain">
+  </header>
+
+  <!-- Hero slider -->
+  <section class="hero glass" aria-label="Portfolio slider">
+    <h1>Muhammad Faraz Hussain <span>· Astro Developer &amp; E-commerce Specialist</span></h1>
+    <main class="stage" id="stage" aria-label="Slider. Drag, swipe, or use arrow keys.">
+      <div class="track" id="track"></div>
+    </main>
+    <div class="dock glass">
+      <button class="nav" id="btnPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+      <img class="thumb" id="dockThumb" src={images.faraz} alt="">
+      <div class="who">
+        <b id="dockName">Muhammad Faraz Hussain</b>
+        <span id="dockSub">Astro Developer · E-commerce Specialist</span>
+      </div>
+      <button class="nav" id="btnNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
+    </div>
+    <div class="dots" id="dots" aria-label="Slides"></div>
+  </section>
+
+  <!-- Scroll: projects -->
+  <section class="section glass" id="work">
+    <p class="kicker">Project Gallery</p>
+    <h2>Selected Work</h2>
+    <p class="lead">Live stores, ordering and booking systems — Astro where it fits, and the right tech for every project. Verified end to end, running for clients in Pakistan, Australia, the USA and Canada.</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- About -->
+  <section class="section glass" id="about">
+    <p class="kicker">About</p>
+    <h2>Astro Developer &amp; E-commerce Specialist</h2>
+    <div class="about-grid">
+      <img class="portrait" src={images.faraz} alt="Portrait of Muhammad Faraz Hussain">
+      <div>
+        <p class="lead" style="margin-top:2px">I&rsquo;m Muhammad Faraz Hussain. Astro is my major focus. I build fast, premium websites and online stores — clean glass interfaces, e-commerce, restaurant ordering, clinic booking and AI tools, with React, Node.js and Flutter where they fit. Decent design, honest details, and everything checked on a real phone before it is called live.</p>
+        <div class="skills">
+          <div><b>Astro Developer — Major Focus</b><span>Fast Astro websites and stores, glassy and mobile first.</span></div>
+          <div><b>E-commerce Specialist</b><span>Catalog, cart, accounts, checkout and store growth.</span></div>
+          <div><b>SEO</b><span>Search-ready structure, AEO/GEO and speed built in.</span></div>
+          <div><b>React &amp; Node.js</b><span>Full-stack web apps, APIs and ordering systems.</span></div>
+          <div><b>JavaScript · HTML · CSS</b><span>Clean, premium interfaces with honest details.</span></div>
+          <div><b>Flutter</b><span>Cross-platform mobile app interfaces.</span></div>
+        </div>
+        <div class="skill-chips" aria-label="Skills"><span>Astro</span><span>E-commerce</span><span>SEO</span><span>React</span><span>Node.js</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Flutter</span></div>
+        <div class="cta-row">
+          <a class="btn" href="https://muhammadfarazhussain.me" target="_blank" rel="noopener">muhammadfarazhussain.me</a>
+          <a class="btn ghost" href="#work">View My Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section glass" id="education">
+    <p class="kicker">Education</p>
+    <h2>Education &amp; Experience</h2>
+    <div class="timeline">
+      <div><span class="years">2019 – 2024</span><div><h3>BS Computer Science</h3><p>University of Lahore — programming, networks and systems; the foundation for building fast, secure products for the web.</p></div></div>
+      <div><span class="years">2024 – 2026</span><div><h3>Cyber Security Specialist</h3><p>Hatzs Dimensions Pvt Ltd, Lahore — security thinking baked into every website and store since.</p></div></div>
+      <div><span class="years">2026 – Present</span><div><h3>Astro Developer &amp; E-commerce Specialist · DevNext</h3><p>Building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section glass" id="contact">
+    <p class="kicker">Contact</p>
+    <h2>Let&rsquo;s Work Together</h2>
+    <p class="lead">Have a store, restaurant, clinic or website project in mind? Start from my portfolio — every project above is live, and you can open it from its link.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://muhammadfarazhussain.me" target="_blank" rel="noopener">muhammadfarazhussain.me</a>
+      <a class="btn ghost" href="mailto:Rajputfaraz086@gmail.com">Email Me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/muhammadfarazhussain" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/fazi-uv" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <footer><b>Muhammad Faraz Hussain</b> · Astro Developer · E-commerce Specialist · DevNext</footer>
+</div>
+
+
+<script is:inline define:vars={{ IMAGES: images }}>
+(function(){
+"use strict";
+var SLIDES=[
+ {name:"Muhammad Faraz Hussain",cat:"Astro Developer · E-commerce Specialist",img:IMAGES.faraz,
+  desc:"Astro is my major focus. I build premium stores and websites with Astro, React, Node.js, JavaScript and Flutter — swipe to see my work.",
+  tags:["Astro","E-commerce","SEO","React · Node.js"],
+  cta:"View My Work",url:"#work",dockSub:"Astro Developer · E-commerce Specialist"},
+ {name:"BazzarMart",cat:"E-Commerce Store · Pakistan",img:IMAGES.bazzarmart,
+  desc:"A premium online store for Pakistan — rich product catalog, guest cart, customer accounts and a polished checkout.",
+  tags:["Astro","E-Commerce","Accounts","Checkout"],
+  cta:"Visit Live Site",url:"https://bazzarmart.com",dockSub:"bazzarmart.com",tech:"Astro · Cloudflare Pages · D1 · Resend"},
+ {name:"Ritz Jewellery",cat:"Luxury Jewellery · Australia",img:IMAGES.ritz,
+  desc:"Black, white and gold luxury for rings and necklaces — an elegant Australian jewellery storefront, mobile first.",
+  tags:["Astro","Luxury UI","Jewellery","Mobile First"],
+  cta:"Visit Live Site",url:"https://ritzjewellery.com.au",dockSub:"ritzjewellery.com.au",tech:"Astro · Cloudflare Pages · Luxury Glass UI"},
+ {name:"American Mega Mart",cat:"Online Mega Store · USA",img:IMAGES.amm,
+  desc:"A USA mega-store experience built for scale — curated products, clean browsing and SEO-first pages that load fast.",
+  tags:["Next.js","React","SEO","Storefront"],
+  cta:"Visit Live Site",url:"https://www.americanmegamart.com",dockSub:"americanmegamart.com",tech:"Next.js · React · Supabase · SEO"},
+ {name:"Cottage Randwick",cat:"Restaurant Ordering · Sydney",img:IMAGES.cottage,
+  desc:"Live online ordering for a Sydney restaurant — full menu, pickup and dine-in ordering with card checkout.",
+  tags:["Ordering","Payments","Menu","Admin"],
+  cta:"Visit Live Site",url:"https://cottagerandwick.com.au",dockSub:"cottagerandwick.com.au",tech:"Next.js · React · Square Checkout · Cloudflare"},
+ {name:"TeachPrep AI",cat:"AI Tools for Teachers",img:IMAGES.teachprep,
+  desc:"An AI companion for teachers — lesson preparation, classroom resources and fresh teaching articles every day.",
+  tags:["AI","Education","Content","SEO"],
+  cta:"Visit Live Site",url:"https://teachprepai.site",dockSub:"teachprepai.site",tech:"HTML · CSS · JavaScript · SEO"},
+ {name:"Dr Murtaza Clinic Canada",cat:"Clinic & Booking · Canada",img:IMAGES.clinic,
+  desc:"A premium clinic website — consultation booking, medicine scanner and product ordering, flowing into WhatsApp.",
+  tags:["Booking","WhatsApp","Scanner","Glass UI"],
+  cta:"Visit Live Site",url:"https://drmurtaza.ca",dockSub:"drmurtaza.ca",tech:"Next.js · React · WhatsApp Booking · Scanner"}
+];
+var N=SLIDES.length, cur=0;
+var track=document.getElementById('track'), dotsEl=document.getElementById('dots');
+var arrow='<svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
+
+var cards=SLIDES.map(function(p,i){
+  var el=document.createElement('article'); el.className='card'; el.dataset.i=i;
+  var ext=p.url.charAt(0)!=='#';
+  el.innerHTML=
+   '<img class="photo"'+(i===0?' style="object-position:center 22%"':'')+' src="'+p.img+'" alt="'+p.name+' — '+p.cat+'" draggable="false">'
+  +'<div class="panel"><h2>'+p.name+'<span class="count">'+(i+1)+' / '+N+'</span></h2>'
+  +'<p class="cat">'+p.cat+'</p>'
+  +'<p class="desc">'+p.desc+'</p>'
+  +'<div class="tags">'+p.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'
+  +(p.tech?'<p class="built"><span>Built with</span> '+p.tech+'</p>':'')+'<div class="visit"><a href="'+p.url+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+p.cta+' '+arrow+'</a>'+(ext?'<a class="domain" href="'+p.url+'" target="_blank" rel="noopener">'+p.dockSub+'</a>':'')+'</div>'
+  +'</div>';
+  track.appendChild(el); return el;
+});
+var dots=SLIDES.map(function(p,i){
+  var b=document.createElement('button'); b.setAttribute('aria-label','Show '+p.name);
+  b.innerHTML='<i></i>'; b.addEventListener('click',function(){go(i);});
+  dotsEl.appendChild(b); return b;
+});
+
+/* project gallery below — original project images */
+document.getElementById('gallery').innerHTML=SLIDES.slice(1).map(function(p){
+  return '<article class="proj"><img src="'+p.img+'" alt="'+p.name+' — '+p.cat+'" loading="lazy">'
+   +'<div class="body"><h3>'+p.name+'</h3><p class="cat">'+p.cat+'</p><p>'+p.desc+'</p>'
+   +'<div class="tags">'+p.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'
+   +'<p class="built"><span>Built with</span> '+p.tech+'</p>'+'<a class="go" href="'+p.url+'" target="_blank" rel="noopener">Visit Live Site '+arrow+'</a>'+'<a class="domain" href="'+p.url+'" target="_blank" rel="noopener">'+p.dockSub+'</a></div></article>';
+}).join('');
+
+function offsetOf(i){var o=i-cur; if(o>N/2)o-=N; if(o<-N/2)o+=N; return o;}
+function layout(dragX){
+  var mobile=window.innerWidth<720;
+  cards.forEach(function(el,i){
+    var o=offsetOf(i), a=Math.abs(o), s=o<0?-1:1;
+    var x,z,ry,sc,op;
+    if(a===0){x=0;z=0;ry=0;sc=1;op=1;}
+    else if(a===1){x=s*(mobile?58:64);z=-200;ry=-s*38;sc=.87;op=.95;}
+    else if(a===2){x=s*(mobile?96:114);z=-380;ry=-s*48;sc=.75;op=.75;}
+    else{x=s*(mobile?122:150);z=-540;ry=-s*54;sc=.66;op=0;}
+    var dx=dragX?dragX*(a===0?0.55:0.32):0;
+    el.style.transform='translateX(calc('+x+'% + '+dx+'px)) translateZ('+z+'px) rotateY('+ry+'deg) scale('+sc+')';
+    el.style.opacity=op; el.style.zIndex=String(30-a*10);
+    el.style.filter=a===0?'none':'brightness('+(a===1?.97:.92)+') saturate(.9)';
+    el.style.pointerEvents=op===0?'none':'auto';
+    el.classList.toggle('is-center',a===0);
+    el.setAttribute('aria-hidden',a===0?'false':'true');
+  });
+  dots.forEach(function(d,i){d.classList.toggle('on',i===cur);});
+  document.getElementById('dockThumb').src=SLIDES[cur].img;
+  document.getElementById('dockName').textContent=SLIDES[cur].name;
+  document.getElementById('dockSub').textContent=SLIDES[cur].dockSub;
+}
+function go(i){cur=((i%N)+N)%N;layout(0);}
+function next(){go(cur+1);} function prev(){go(cur-1);}
+
+document.getElementById('btnNext').addEventListener('click',next);
+document.getElementById('btnPrev').addEventListener('click',prev);
+document.addEventListener('keydown',function(e){
+  if(e.key==='ArrowRight')next(); else if(e.key==='ArrowLeft')prev();
+});
+
+var stage=document.getElementById('stage'), dragX0=null, dragMoved=false;
+track.addEventListener('click',function(e){
+  if(dragMoved)return;
+  var card=e.target.closest('.card'); if(!card)return;
+  var i=+card.dataset.i;
+  if(i!==cur)go(i);
+});
+stage.addEventListener('pointerdown',function(e){
+  if(e.target.closest('a'))return;
+  dragX0=e.clientX; dragMoved=false;
+});
+stage.addEventListener('pointermove',function(e){
+  if(dragX0===null)return;
+  var dx=e.clientX-dragX0;
+  if(Math.abs(dx)>7)dragMoved=true;
+  if(dragMoved)layout(dx);
+});
+function endDrag(e){
+  if(dragX0===null)return;
+  var dx=e.clientX-dragX0; dragX0=null;
+  if(Math.abs(dx)>52){dx<0?next():prev();}
+  else layout(0);
+  setTimeout(function(){dragMoved=false;},60);
+}
+stage.addEventListener('pointerup',endDrag);
+stage.addEventListener('pointercancel',function(){dragX0=null;layout(0);dragMoved=false;});
+
+window.addEventListener('resize',function(){layout(0);});
+layout(0);
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Muhammad Faraz Hussain
 
-> Muhammad Faraz Hussain is an Astro Developer — Astro is his major focus — building fast Astro websites and stores, with React, Next.js and Node.js where they fit and a cyber security background. Based in Burewala, Punjab, Pakistan. Available for freelance and remote work worldwide.
+> Muhammad Faraz Hussain is an Astro Developer — Astro is his major focus — and an E-commerce Specialist, building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter, with a cyber security background. Based in Burewala, Punjab, Pakistan. Available for freelance and remote work worldwide.
 
 Website: https://muhammadfarazhussain.me/
 Email: Rajputfaraz086@gmail.com
@@ -15,7 +15,11 @@ Product Hunt: https://www.producthunt.com/@muhammadfarazhussain
 ## Services and skills
 
 - Astro Developer (major focus): fast Astro websites and stores — BazzarMart and Ritz Jewellery
+- E-commerce Specialist: online stores, catalog, cart, accounts and checkout
+- SEO: search-ready structure, AEO/GEO and performance
 - React & Node.js full-stack web development
+- JavaScript, HTML and CSS
+- Flutter mobile app development
 - Cyber Security & VAPT (network security, AWS & Azure, incident response)
 - Shopify & eBay store management
 - Meta Ads & marketing, TikTok Ads
@@ -30,9 +34,9 @@ Product Hunt: https://www.producthunt.com/@muhammadfarazhussain
 - Ritz Jewellery (https://ritzjewellery.com.au): Premium jewellery store for Australia built with Astro.
 
 - Cottage Randwick (https://cottagerandwick.com.au/): A complete Next.js restaurant system for Cottage Randwick in Sydney — online ordering for pickup and dine-in, Square card payments with POS receipt printing, live admin panel, customer chat, table reservations and order confirmation emails, on Cloudflare Pages, Workers and D1.
-- TeachPrepAI (https://teachprepai.site): An independent review and guide site covering AI tools for teachers — honest comparisons, free picks, lesson-planning resources and a free Teacher AI tool for creating classroom materials.
-- American Mega Mart (https://www.americanmegamart.com): A USA online store built by Muhammad Faraz Hussain.
-- Dr Murtaza Clinic Canada: Clinic website with form-first WhatsApp booking, reviews and a homeopathic medicine scanner.
+- TeachPrepAI (https://teachprepai.site): Built with HTML, CSS and JavaScript with SEO — an independent review and guide site covering AI tools for teachers — honest comparisons, free picks, lesson-planning resources and a free Teacher AI tool for creating classroom materials.
+- American Mega Mart (https://www.americanmegamart.com): A USA online store built with Next.js, React and Supabase.
+- Dr Murtaza Clinic Canada (https://drmurtaza.ca): Next.js clinic website with form-first WhatsApp booking, reviews and a homeopathic medicine scanner.
 - Islamabad Lab (https://islamabadlab.com/): Complete lab system - online test bookings, customer report uploads, employee management and staff cards.
 - EK415 Driver Jobs: Admin and driver portals for posting and accepting jobs.
 - Fragrances In (https://fragrancesin.vercel.app/): A fragrance web store designed and built with React and Node.js — product catalogue, shopping experience and store management.
