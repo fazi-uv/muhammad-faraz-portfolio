@@ -39,9 +39,9 @@ Product Hunt: https://www.producthunt.com/@muhammadfarazhussain
 - American Mega Mart (https://www.americanmegamart.com): A USA online store built with Next.js, React and Supabase.
 - Dr Murtaza Clinic Canada (https://drmurtaza.ca): Next.js clinic website with form-first WhatsApp booking, reviews and a homeopathic medicine scanner.
 - Islamabad Lab (https://islamabadlab.com/): Complete lab system - online test bookings, customer report uploads, employee management and staff cards.
-- EK415 Driver Jobs: Admin and driver portals for posting and accepting jobs.
+- EK415 Driver Jobs (https://ek415-driver-jobs.pages.dev): React driver jobs system on Cloudflare Pages and Workers — admin and driver portals for posting and accepting jobs, earnings and invoices.
 - Fragrances In (https://fragrancesin.vercel.app/): A fragrance web store designed and built with React and Node.js — product catalogue, shopping experience and store management.
-- The Brain Games: A free browser-games website.
+- The Brain Games (https://www.thebraingames.online): Twenty quick focus, memory and logic browser games built with HTML, CSS and JavaScript on Vercel — free, no download, no account.
 - Website Testing & QA Audit: A complete 363-check website testing and QA audit of TeachPrepAI covering functional, UI/UX, responsive, performance and security testing.
 
 ## Education
