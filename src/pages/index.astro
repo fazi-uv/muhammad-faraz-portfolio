@@ -1,6 +1,6 @@
 ---
 import { images } from "../data/images";
-const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://muhammadfarazhussain.me/#person", "name": "Muhammad Faraz Hussain", "url": "https://muhammadfarazhussain.me/", "jobTitle": "Astro Developer & E-commerce Specialist", "description": "Muhammad Faraz Hussain is an Astro Developer (major focus) and E-commerce Specialist building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.", "email": "mailto:Rajputfaraz086@gmail.com", "knowsAbout": ["Astro", "E-commerce", "SEO", "React", "Node.js", "JavaScript", "HTML", "CSS", "Flutter", "Web Development", "Online Stores"], "sameAs": ["https://github.com/fazi-uv", "https://www.linkedin.com/in/muhammadfarazhussain", "https://linktr.ee/Muhammadfarazhussain"]}, {"@type": "WebSite", "name": "Muhammad Faraz Hussain \u2014 Astro Developer", "url": "https://muhammadfarazhussain.me/"}, {"@type": "ProfilePage", "url": "https://muhammadfarazhussain.me/", "mainEntity": {"@id": "https://muhammadfarazhussain.me/#person"}}]};
+const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://muhammadfarazhussain.me/#person", "name": "Muhammad Faraz Hussain", "url": "https://muhammadfarazhussain.me/", "jobTitle": "Astro Developer and React Node.js", "description": "Muhammad Faraz Hussain is an Astro Developer (major focus) and E-commerce Specialist building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.", "email": "mailto:Rajputfaraz086@gmail.com", "knowsAbout": ["Astro", "E-commerce", "SEO", "React", "Node.js", "JavaScript", "HTML", "CSS", "Flutter", "Web Development", "Online Stores"], "sameAs": ["https://github.com/fazi-uv", "https://www.linkedin.com/in/muhammadfarazhussain", "https://linktr.ee/Muhammadfarazhussain"]}, {"@type": "WebSite", "name": "Muhammad Faraz Hussain \u2014 Astro Developer", "url": "https://muhammadfarazhussain.me/"}, {"@type": "ProfilePage", "url": "https://muhammadfarazhussain.me/", "mainEntity": {"@id": "https://muhammadfarazhussain.me/#person"}}]};
 ---
 <!doctype html>
 <html lang="en">
@@ -8,7 +8,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist</title>
+<title>Muhammad Faraz Hussain — Astro Developer and React Node.js</title>
 <meta name="description" content="Muhammad Faraz Hussain — Astro Developer (major focus) and E-commerce Specialist. Fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <meta name="keywords" content="Muhammad Faraz Hussain, Astro Developer, E-commerce Specialist, SEO, React Developer, Node.js Developer, JavaScript Developer, HTML, CSS, Flutter Developer, Web Developer Pakistan">
 <meta name="author" content="Muhammad Faraz Hussain">
@@ -16,11 +16,11 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <link rel="canonical" href="https://muhammadfarazhussain.me/">
 <link rel="icon" href="/favicon.png">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist">
+<meta property="og:title" content="Muhammad Faraz Hussain — Astro Developer and React Node.js">
 <meta property="og:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <meta property="og:url" content="https://muhammadfarazhussain.me/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Muhammad Faraz Hussain — Astro Developer &amp; E-commerce Specialist">
+<meta name="twitter:title" content="Muhammad Faraz Hussain — Astro Developer and React Node.js">
 <meta name="twitter:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 <style is:global>
@@ -155,7 +155,10 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     .topbar{height:auto;flex-wrap:wrap;border-radius:28px;padding:12px 14px 8px 18px;row-gap:4px}
     .topbar nav{order:3;flex-basis:100%;justify-content:center;margin:0}
     .topbar .avatar{order:2;width:38px;height:38px}
-    .topbar .name{font-size:11.5px;letter-spacing:.06em}
+    .topbar .name{font-size:11.5px;letter-spacing:.06em;text-align:center;padding-left:38px}
+    .hero h1{text-align:center}
+    .hero h1 span{display:block;margin-top:6px;text-align:center}
+    .dock .who{text-align:center}
     .topbar nav a{padding:9px 11px;font-size:13.5px}
     .topbar nav a{padding:8px 8px;font-size:12.5px}
     .hero{padding-top:24px;border-radius:28px}
@@ -201,7 +204,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 
   <!-- Hero slider -->
   <section class="hero glass" aria-label="Portfolio slider">
-    <h1>Muhammad Faraz Hussain <span>· Astro Developer &amp; E-commerce Specialist</span></h1>
+    <h1>Muhammad Faraz Hussain <span>· Astro Developer and React Node.js</span></h1>
     <main class="stage" id="stage" aria-label="Slider. Drag, swipe, or use arrow keys.">
       <div class="track" id="track"></div>
     </main>
@@ -210,7 +213,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
       <img class="thumb" id="dockThumb" src={images.faraz} alt="">
       <div class="who">
         <b id="dockName">Muhammad Faraz Hussain</b>
-        <span id="dockSub">Astro Developer · E-commerce Specialist</span>
+        <span id="dockSub">Astro Developer and React Node.js</span>
       </div>
       <button class="nav" id="btnNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
     </div>
@@ -228,7 +231,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   <!-- About -->
   <section class="section glass" id="about">
     <p class="kicker">About</p>
-    <h2>Astro Developer &amp; E-commerce Specialist</h2>
+    <h2>Astro Developer and React Node.js</h2>
     <div class="about-grid">
       <img class="portrait" src={images.faraz} alt="Portrait of Muhammad Faraz Hussain">
       <div>
@@ -257,7 +260,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     <div class="timeline">
       <div><span class="years">2019 – 2024</span><div><h3>BS Computer Science</h3><p>University of Lahore — programming, networks and systems; the foundation for building fast, secure products for the web.</p></div></div>
       <div><span class="years">2024 – 2026</span><div><h3>Cyber Security Specialist</h3><p>Hatzs Dimensions Pvt Ltd, Lahore — security thinking baked into every website and store since.</p></div></div>
-      <div><span class="years">2026 – Present</span><div><h3>Astro Developer &amp; E-commerce Specialist · DevNext</h3><p>Building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada.</p></div></div>
+      <div><span class="years">2026 – Present</span><div><h3>Astro Developer and React Node.js · DevNext</h3><p>Building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada.</p></div></div>
     </div>
   </section>
 
@@ -274,7 +277,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     </div>
   </section>
 
-  <footer><b>Muhammad Faraz Hussain</b> · Astro Developer · E-commerce Specialist · DevNext</footer>
+  <footer><b>Muhammad Faraz Hussain</b> · Astro Developer and React Node.js · DevNext</footer>
 </div>
 
 
@@ -282,10 +285,10 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 (function(){
 "use strict";
 var SLIDES=[
- {name:"Muhammad Faraz Hussain",cat:"Astro Developer · E-commerce Specialist",img:IMAGES.faraz,
+ {name:"Muhammad Faraz Hussain",cat:"Astro Developer and React Node.js",img:IMAGES.faraz,
   desc:"Astro is my major focus. I build premium stores and websites with Astro, React, Node.js, JavaScript and Flutter — swipe to see my work.",
   tags:["Astro","E-commerce","SEO","React · Node.js"],
-  cta:"View My Work",url:"#work",dockSub:"Astro Developer · E-commerce Specialist"},
+  cta:"View My Work",url:"#work",dockSub:"Astro Developer and React Node.js"},
  {name:"BazzarMart",cat:"E-Commerce Store · Pakistan",img:IMAGES.bazzarmart,
   desc:"A premium online store for Pakistan — rich product catalog, guest cart, customer accounts and a polished checkout.",
   tags:["Astro","E-Commerce","Accounts","Checkout"],
