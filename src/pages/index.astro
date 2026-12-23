@@ -1,6 +1,6 @@
 ---
 import { images } from "../data/images";
-const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://muhammadfarazhussain.me/#person", "name": "Muhammad Faraz Hussain", "url": "https://muhammadfarazhussain.me/", "jobTitle": "Astro Developer and React Node.js", "description": "Muhammad Faraz Hussain is an Astro Developer (major focus) and E-commerce Specialist building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.", "email": "mailto:Rajputfaraz086@gmail.com", "knowsAbout": ["Astro", "Next.js", "E-commerce", "SEO", "React", "Node.js", "JavaScript", "HTML", "CSS", "Flutter", "Web Development", "Online Stores"], "sameAs": ["https://github.com/fazi-uv", "https://www.linkedin.com/in/muhammadfarazhussain", "https://linktr.ee/Muhammadfarazhussain"]}, {"@type": "WebSite", "name": "Muhammad Faraz Hussain \u2014 Astro Developer", "url": "https://muhammadfarazhussain.me/"}, {"@type": "ProfilePage", "url": "https://muhammadfarazhussain.me/", "mainEntity": {"@id": "https://muhammadfarazhussain.me/#person"}}]};
+const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://muhammadfarazhussain.me/#person", "name": "Muhammad Faraz Hussain", "url": "https://muhammadfarazhussain.me/", "jobTitle": "Astro Developer and React Node.js", "description": "Muhammad Faraz Hussain is an Astro Developer (major focus) and E-commerce Specialist building fast premium websites and online stores with Astro, Next.js, Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.", "email": "mailto:Rajputfaraz086@gmail.com", "knowsAbout": ["Astro", "Next.js", "E-commerce", "SEO", "React", "Node.js", "JavaScript", "HTML", "CSS", "Flutter", "Web Development", "Online Stores"], "sameAs": ["https://github.com/fazi-uv", "https://www.linkedin.com/in/muhammadfarazhussain", "https://linktr.ee/Muhammadfarazhussain"]}, {"@type": "WebSite", "name": "Muhammad Faraz Hussain \u2014 Astro Developer", "url": "https://muhammadfarazhussain.me/"}, {"@type": "ProfilePage", "url": "https://muhammadfarazhussain.me/", "mainEntity": {"@id": "https://muhammadfarazhussain.me/#person"}}]};
 ---
 <!doctype html>
 <html lang="en">
@@ -9,7 +9,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>Muhammad Faraz Hussain — Astro Developer and React Node.js</title>
-<meta name="description" content="Muhammad Faraz Hussain — Astro Developer (major focus) and E-commerce Specialist. Fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<meta name="description" content="Muhammad Faraz Hussain — Astro Developer (major focus) and E-commerce Specialist. Fast premium websites and online stores with Astro, Next.js, Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <meta name="keywords" content="Muhammad Faraz Hussain, Astro Developer, Next.js Developer, E-commerce Specialist, SEO, React Developer, Node.js Developer, JavaScript Developer, HTML, CSS, Flutter Developer, Web Developer Pakistan">
 <meta name="author" content="Muhammad Faraz Hussain">
 <meta name="robots" content="index, follow">
@@ -17,11 +17,11 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
 <link rel="icon" href="/favicon.png">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Muhammad Faraz Hussain — Astro Developer and React Node.js">
-<meta property="og:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<meta property="og:description" content="Fast premium Astro websites and online stores — Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <meta property="og:url" content="https://muhammadfarazhussain.me/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Muhammad Faraz Hussain — Astro Developer and React Node.js">
-<meta name="twitter:description" content="Fast premium Astro websites and online stores — SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
+<meta name="twitter:description" content="Fast premium Astro websites and online stores — Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter.">
 <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 <style is:global>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -129,6 +129,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   .about-grid .portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:26px;border:1px solid #fff;box-shadow:0 18px 40px rgba(60,78,105,.18)}
   .skills{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
   .skills div{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:16px 18px}
+  .skills div:last-child{grid-column:1/-1}
   .skills b{display:block;font-size:15px}
   .skills span{display:block;margin-top:3px;font-size:13px;line-height:1.5;color:#5a6373}
   .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
@@ -145,6 +146,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
   .timeline div{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:20px 22px;display:grid;grid-template-columns:150px 1fr;gap:18px}
   .timeline .years{font-size:13.5px;font-weight:700;color:#7c8598;padding-top:3px}
   .timeline h3{margin:0;font-size:18px;font-weight:700}
+  .timeline p a{color:inherit;font-weight:650;text-decoration:underline;text-underline-offset:3px}
   .timeline p{margin:5px 0 0;font-size:14.5px;line-height:1.6;color:#4a5264}
   @media (max-width:720px){.timeline div{grid-template-columns:1fr;gap:6px}}
   footer{margin-top:22px;text-align:center;font-size:13.5px;color:#7c8598;padding:6px 0 2px}
@@ -285,16 +287,17 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     <div class="about-grid">
       <img class="portrait" src={images.faraz} alt="Portrait of Muhammad Faraz Hussain">
       <div>
-        <p class="lead" style="margin-top:2px">I&rsquo;m Muhammad Faraz Hussain. Astro is my major focus. I build fast, premium websites and online stores — clean glass interfaces, e-commerce, restaurant ordering, clinic booking and AI tools, with React, Node.js and Flutter where they fit. Decent design, honest details, and everything checked on a real phone before it is called live.</p>
+        <p class="lead" style="margin-top:2px">I&rsquo;m Muhammad Faraz Hussain. Astro is my major focus. I build fast, premium websites and online stores — clean glass interfaces, e-commerce, restaurant ordering, clinic booking and AI tools, with Next.js, React, Node.js and Flutter where they fit. Decent design, honest details, and everything checked on a real phone before it is called live.</p>
         <div class="skills">
           <div><b>Astro Developer — Major Focus</b><span>Fast Astro websites and stores, glassy and mobile first.</span></div>
+          <div><b>Next.js Developer</b><span>Next.js experience — American Mega Mart, Cottage Randwick ordering and Dr Murtaza Clinic Canada booking.</span></div>
           <div><b>E-commerce Specialist</b><span>Catalog, cart, accounts, checkout and store growth.</span></div>
           <div><b>SEO</b><span>Search-ready structure, AEO/GEO and speed built in.</span></div>
           <div><b>React &amp; Node.js</b><span>Full-stack web apps, APIs and ordering systems.</span></div>
           <div><b>JavaScript · HTML · CSS</b><span>Clean, premium interfaces with honest details.</span></div>
           <div><b>Flutter</b><span>Cross-platform mobile app interfaces.</span></div>
         </div>
-        <div class="skill-chips" aria-label="Skills"><span>Astro</span><span>E-commerce</span><span>SEO</span><span>React</span><span>Node.js</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Flutter</span></div>
+        <div class="skill-chips" aria-label="Skills"><span>Astro</span><span>Next.js</span><span>E-commerce</span><span>SEO</span><span>React</span><span>Node.js</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Flutter</span></div>
         <div class="cta-row">
           <a class="btn" href="https://muhammadfarazhussain.me" target="_blank" rel="noopener">muhammadfarazhussain.me</a>
           <a class="btn ghost" href="#work">View My Work</a>
@@ -310,6 +313,7 @@ const schema = {"@context": "https://schema.org", "@graph": [{"@type": "Person",
     <div class="timeline">
       <div><span class="years">2019 – 2024</span><div><h3>BS Computer Science</h3><p>University of Lahore — programming, networks and systems; the foundation for building fast, secure products for the web.</p></div></div>
       <div><span class="years">2024 – 2026</span><div><h3>Cyber Security Specialist</h3><p>Hatzs Dimensions Pvt Ltd, Lahore — security thinking baked into every website and store since.</p></div></div>
+      <div><span class="years">2026 – Present</span><div><h3>Next.js Experience</h3><p>Built and shipped live Next.js projects: <a href="https://www.americanmegamart.com" target="_blank" rel="noopener">American Mega Mart</a> (USA online store), <a href="https://cottagerandwick.com.au" target="_blank" rel="noopener">Cottage Randwick</a> (Sydney restaurant ordering with Square checkout) and <a href="https://drmurtaza.ca" target="_blank" rel="noopener">Dr Murtaza Clinic Canada</a> (WhatsApp booking and medicine scanner).</p></div></div>
       <div><span class="years">2026 – Present</span><div><h3>Astro Developer and React Node.js · DevNext</h3><p>Building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada.</p></div></div>
     </div>
   </section>
@@ -533,10 +537,10 @@ var RULES=[
  {k:['flutter','mobile app','app'],a:"Faraz also works with <b>Flutter</b> for cross-platform mobile app interfaces, alongside Astro, React and Node.js for the web."},
  {k:['seo','google','rank'],a:"<b>SEO</b> is built into Faraz's work — search-ready structure, AEO/GEO and speed, so stores and websites are ready to be found on Google and AI search."},
  {k:['e-commerce','ecommerce','store','shop','checkout'],a:"Faraz is an <b>E-commerce Specialist</b> — catalog, cart, customer accounts, checkout and store growth. See <b>BazzarMart</b> (Astro), <b>Ritz Jewellery</b> (Astro) and <b>American Mega Mart</b> (Next.js) in the gallery above."},
- {k:['skill','technology','tech','stack','language'],a:"Faraz's skills: <b>Astro (major focus)</b>, E-commerce, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter — plus Next.js projects. Full detail is in the About section above."},
+ {k:['skill','technology','tech','stack','language'],a:"Faraz's skills: <b>Astro (major focus)</b>, <b>Next.js</b>, E-commerce, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter. His Next.js experience: American Mega Mart, Cottage Randwick and Dr Murtaza Clinic Canada. Full detail is in the About section above."},
  {k:['project','work','portfolio','built','website'],a:"Selected work: <b>BazzarMart</b> and <b>Ritz Jewellery</b> (Astro), <b>American Mega Mart</b>, <b>Cottage Randwick</b> and <b>Dr Murtaza Clinic Canada</b> (Next.js), and <b>TeachPrep AI</b> (HTML · CSS · JavaScript). Scroll to <a href=\"#work\">Selected Work</a> — every project has its live link and the tech it was built with."},
  {k:['education','degree','study','university','qualification'],a:"Faraz holds a <b>BS Computer Science</b> from the University of Lahore (2019–2024) and worked as a Cyber Security Specialist at Hatzs Dimensions Pvt Ltd, Lahore (2024–2026)."},
- {k:['experience','background','who','about','faraz'],a:"<b>Muhammad Faraz Hussain</b> is an Astro Developer and React Node.js developer at DevNext, building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada."},
+ {k:['experience','background','who','about','faraz'],a:"<b>Muhammad Faraz Hussain</b> is an Astro Developer and React Node.js developer at DevNext, with Next.js experience on American Mega Mart, Cottage Randwick and Dr Murtaza Clinic Canada — building premium stores, ordering and booking systems for clients in Pakistan, Australia, the USA and Canada."},
  {k:['hire','contact','email','price','cost','quote','order','start'],a:"To start a project, email Faraz at <a href=\"mailto:Rajputfaraz086@gmail.com\">Rajputfaraz086@gmail.com</a>, or connect on <a href=\"https://www.linkedin.com/in/muhammadfarazhussain\" target=\"_blank\" rel=\"noopener\">LinkedIn</a> and <a href=\"https://github.com/fazi-uv\" target=\"_blank\" rel=\"noopener\">GitHub</a>. Tell him about your store or website and he will reply with next steps."},
  {k:['hello','hi','salam','assalam'],a:"Assalamualaikum! Ask me about Faraz's <b>skills</b>, <b>projects</b>, or how to <b>hire</b> him."},
  {k:['thank','shukriya'],a:"You're welcome! Anything else about Faraz's work?"}

@@ -1,6 +1,6 @@
 # Muhammad Faraz Hussain
 
-> Muhammad Faraz Hussain is an Astro Developer — Astro is his major focus — and an E-commerce Specialist, building fast premium websites and online stores with Astro, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter, with a cyber security background. Based in Burewala, Punjab, Pakistan. Available for freelance and remote work worldwide.
+> Muhammad Faraz Hussain is an Astro Developer — Astro is his major focus — and an E-commerce Specialist, building fast premium websites and online stores with Astro, Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter, with a cyber security background. Based in Burewala, Punjab, Pakistan. Available for freelance and remote work worldwide.
 
 Website: https://muhammadfarazhussain.me/
 Email: Rajputfaraz086@gmail.com
@@ -15,6 +15,7 @@ Product Hunt: https://www.producthunt.com/@muhammadfarazhussain
 ## Services and skills
 
 - Astro Developer (major focus): fast Astro websites and stores — BazzarMart and Ritz Jewellery
+- Next.js Developer: Next.js experience — American Mega Mart (USA online store), Cottage Randwick (Sydney restaurant ordering, Square checkout) and Dr Murtaza Clinic Canada (WhatsApp booking, medicine scanner)
 - E-commerce Specialist: online stores, catalog, cart, accounts and checkout
 - SEO: search-ready structure, AEO/GEO and performance
 - React & Node.js full-stack web development
