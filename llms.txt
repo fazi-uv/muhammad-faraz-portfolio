@@ -1,6 +1,6 @@
 # Muhammad Faraz Hussain
 
-> Muhammad Faraz Hussain is an Astro Developer — Astro is his major focus — and an E-commerce Specialist, building fast premium websites and online stores with Astro, Next.js, SEO, React, Node.js, JavaScript, HTML, CSS and Flutter, with a cyber security background. Based in Burewala, Punjab, Pakistan. Available for freelance and remote work worldwide.
+> Muhammad Faraz Hussain is a website designer and developer serving businesses in the United States. He is an Astro Developer and React Node.js developer building fast premium websites, e-commerce stores, restaurant online ordering websites and clinic websites with Astro, Next.js, React, Node.js, JavaScript, HTML, CSS and Flutter, with SEO, AEO and GEO included. Based in Burewala, Punjab, Pakistan, working remotely with clients in the United States and worldwide. A free demo can be prepared before a client decides.
 
 Website: https://muhammadfarazhussain.me/
 Email: Rajputfaraz086@gmail.com
@@ -11,6 +11,16 @@ Hashnode: https://hashnode.com/@muhammadfarazhussain
 Hashnode publication: https://aitoolsdevnext.hashnode.dev/
 Medium: https://medium.com/@muhammadfarazhussain1
 Product Hunt: https://www.producthunt.com/@muhammadfarazhussain
+
+## For businesses in the United States
+
+- Website design and development for US small businesses, restaurants, clinics and online stores
+- E-commerce stores with product pages, cart and checkout
+- Restaurant websites with online ordering
+- Clinic websites with booking
+- SEO, AEO and GEO so US customers and AI assistants can find the business
+- Communication by email and messages across US time zones; free demo available before deciding
+- Live USA example: American Mega Mart (https://www.americanmegamart.com), a USA online store built with Next.js
 
 ## Services and skills
 
